@@ -1,0 +1,6 @@
+{
+  "name": "Gemini AI Studio",
+  "description": "An intelligent AI Assistant platform inspired by Google Gemini and ChatGPT featuring real-time streaming, image vision, Google Search grounding, image generation, text-to-speech, code rendering, and custom AI personas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
